@@ -1,5 +1,6 @@
 The bitcoin node that we will install runs on a Linux/Debian-based operating system. In order to most effectively interact with it, we recommend running an Ubuntu installation.
 If you don't have access to a machine that runs Ubuntu, you can run Ubuntu virtually on your Mac or Windows machine.
+
 # Installation on Mac
 To run Ubuntu in parallel to the Mac OS you can choose several methods, e.g.
 * Partition your harddrive and install Ubuntu next to Mac OS.
@@ -28,6 +29,7 @@ You will use this downloaded Ubuntu OS through VirtualBox.
    (Use the default parameters on the 'File Location' page)
    ![](https://github.com/alphamike01/Bitcoin-Fullnode/blob/master/Ubuntu_file_location.png)
 
+# Preparation of Ubuntu
 ## Launch Ubuntu
 * Click on your newly created image
   ![](https://github.com/alphamike01/Bitcoin-Fullnode/blob/master/Ubuntu_icon.png)
