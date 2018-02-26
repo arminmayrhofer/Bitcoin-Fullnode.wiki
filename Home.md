@@ -9,4 +9,4 @@ For more context on what a full node is and what you can do with it, please visi
 
 
 ***
-NEXT CHAPTER: [Prerequisites](https://github.com/arminmayrhofer/Fullnode/wiki/Prerequisites)
+NEXT CHAPTER: [Prerequisites](https://github.com/arminmayrhofer/Bitcoin-Fullnode/wiki/Prerequisites)
