@@ -50,9 +50,16 @@ You will use this downloaded Ubuntu OS through VirtualBox.
 * Let the installation finish and restart Ubuntu with 'Restart Now'
 
 ## Additional setup for Ubuntu
-> TBD - will share relevant and helpful software downloads we recommend for the process
+There are some additional applications that we want to install to support our work on the Bitcoin Node and overall make things easier to use. Select to the 'Application Software' icon in the navigation on the left and install:
+* Chromium Web Browser
+![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/VB_Ubuntu_Chromium_Browser.png)
+
+* Launch your newly installed Chromium Web Browser and install the following applications
+   * Etcher
+   * PyBitmessage
+
+***
+> To be continued
+
 
 Compare the [VirtualBox User Manual](https://www.virtualbox.org/manual/) for details
-
-# Installation on Windows
-> This installation guide will be added later
