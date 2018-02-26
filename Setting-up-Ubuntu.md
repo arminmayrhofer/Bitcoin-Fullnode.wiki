@@ -2,6 +2,7 @@ The bitcoin node that we will install runs on a Linux/Debian-based operating sys
 If you don't have access to a machine that runs Ubuntu, you can run Ubuntu virtually on your Mac or Windows machine.
 
 # Installation on Mac
+We are looking at a Mac as an example. In principle the same process applies for Windows.
 To run Ubuntu in parallel to the Mac OS you can choose several methods, e.g.
 * Partition your harddrive and install Ubuntu next to Mac OS.
 * Use Parallels to run Ubuntu virtually (commercial product)
@@ -23,14 +24,14 @@ You will use this downloaded Ubuntu OS through VirtualBox.
 * Click 'New'
 * Select the follow parameters:
    * Screen 1
-   (Memory Size: Choose around 8 GB to allow sufficient space for Ubuntu to run)
+   (Memory Size: Choose around 9 GB to allow sufficient space for Ubuntu to run)
    ![](https://github.com/alphamike01/Bitcoin-Fullnode/blob/master/Ubuntu_VB.png)
    * Screen 2
    (Use the default parameters on the 'File Location' page)
    ![](https://github.com/alphamike01/Bitcoin-Fullnode/blob/master/Ubuntu_file_location.png)
 
 # Preparation of Ubuntu
-## Launch Ubuntu
+## Launch Ubuntu for the first time
 * Click on your newly created image
   ![](https://github.com/alphamike01/Bitcoin-Fullnode/blob/master/Ubuntu_icon.png)
 * Select 'Settings'
@@ -40,6 +41,13 @@ You will use this downloaded Ubuntu OS through VirtualBox.
 * Click 'Choose Disk' and select the Ubuntu .iso image file you downloaded earlier
 * Confirm with 'OK'
 * Run Ubuntu by double-clicking or clicking 'Start'
+* Choose your language
+* Select 'Install Ubuntu'
+* Check 'Download updates while installing Ubuntu'
+* Use the default option 'Erase disk and install Ubuntu'. Don't worry, the warning relates to what VirtualBox sees. VirtualBox has no knowledge of and access to your actual OS, it lives in a virtual machine only.
+* Continue through the setup wizard for your location and keyboard layout
+* Enter your details in 'Who are you'. I suggest to keep it simply. This will be the login and password to use to access/unlock Ubuntu on your virtual machine
+* Let the installation finish and restart Ubuntu with 'Restart Now'
 
 ## Additional setup for Ubuntu
 > TBD - will share relevant and helpful software downloads we recommend for the process
