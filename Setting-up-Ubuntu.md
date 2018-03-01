@@ -74,3 +74,6 @@ There are some additional applications that we want to install to support our wo
    * Copy/Paste will now also work between your machine and Ubuntu, however the keyboard shortcuts are likely different. Instead of 'cmd-c or p' on Mac, you will need to use 'shift-ctrl-c or p' in Ubuntu. Alternatively, just use right-click and 'paste'.
 
 Compare the [VirtualBox User Manual](https://www.virtualbox.org/manual/) for details
+
+***
+NEXT CHAPTER: [Setting up your Node](https://github.com/arminmayrhofer/Bitcoin-Fullnode/wiki/Setting-up-your-Node)
