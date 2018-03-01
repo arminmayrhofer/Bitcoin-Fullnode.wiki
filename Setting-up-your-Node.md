@@ -1,7 +1,7 @@
 Your Node consists of 3 main parts:
-1. *CPU*: we are using an Odroid HC1, which are running an ARM-chipset. Power adapter usually sold separately
-2. OS: We are using an Armbian OS that is well suited for Odroid devices with ARM processors. This will be installed on an SD card.
-3. Harddrive: The actual harddrive onto which we will install the Bitcoin full node
+1. **CPU**: we are using an Odroid HC1, which are running an ARM-chipset. Power adapter usually sold separately
+2. **OS**: We are using an Armbian OS that is well suited for Odroid devices with ARM processors. This will be installed on an SD card.
+3. **Harddrive**: The actual harddrive onto which we will install the Bitcoin full node
 
 # Hardware
 
