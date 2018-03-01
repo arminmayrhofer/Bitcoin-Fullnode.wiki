@@ -7,9 +7,9 @@ Your Node consists of 3 main parts:
 
 Get familiar with your hardware first.
 These are your basic components:
-![](Bitcoin-Fullnode/OdroidHC1_SD_harddrive.jpg)
+![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/OdroidHC1_SD_harddrive.jpg)
 Ordoid HC1, SD Card, Harddrive (just for illustration purpose, this one would be too small)
 
 Assembled Odroid HC1:
-![](Bitcoin-Fullnode/Odroid_assembled.jpg)
+![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Odroid_assembled.jpg)
 
