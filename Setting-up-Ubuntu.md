@@ -60,10 +60,11 @@ There are some additional applications that we want to install to support our wo
 * Share Folders and Clipboard
    * From Ubuntu, go to the main Menu -> Devices -> Insert Guest Addition CD image
    * Select 'Run' and enter your Ubuntu password. Press return to close the terminal window once installations is complete
-   * Folder: got to the main Menu -> Devices -> Shared Folders -> Shared Folder Settings
+   * Folder: go to the main Menu -> Devices -> Shared Folders -> Shared Folder Settings
       * Select the small 'Add Folder' icon
+      * Select 'Other' and choose your 'Downloads' folder. You can choose any folder you want, but I suggest using the downloads folder to have direct access to downloaded files
+    * Clipboard: go to the main Menu -> Devices -> Shared clipboard -> Bidirectional between your local and the virtual machine. This will be helpful to copy/paste terminal commands
    * On the top-right cogwheel select 'Shut down' then 'Restart' to restart Ubuntu after the installation
-* Share you /Download Folder between your local and the virtual machine. This will be necessary to exchange files
-* Share your clipboard between your local and the virtual machine. This will be helpful to copy/paste terminal commands
+* 
 
 Compare the [VirtualBox User Manual](https://www.virtualbox.org/manual/) for details
