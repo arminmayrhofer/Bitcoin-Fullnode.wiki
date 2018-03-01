@@ -60,10 +60,10 @@ There are some additional applications that we want to install to support our wo
 * Share Folders and Clipboard - this will help exchange files and do copy/paste between your local machine and Ubuntu
    * From Ubuntu, go to the main Menu -> Devices -> Insert Guest Addition CD image
    * Select 'Run' and enter your Ubuntu password. Press return to close the terminal window once installations is complete
-   * Folders: go to the main Menu -> Devices -> Shared Folders -> Shared Folder Settings
+   * **Folders**: go to the main Menu -> Devices -> Shared Folders -> Shared Folder Settings
       * Select the small 'Add Folder' icon
       * Select 'Other' and choose your 'Downloads' folder and check 'Auto-Mount'. You can choose any folder you want, but I suggest using the downloads folder to have direct access to downloaded files
-   * Clipboard: go to the main Menu -> Devices -> Shared clipboard -> Bidirectional
+   * **Clipboard**: go to the main Menu -> Devices -> Shared clipboard -> Bidirectional
    * Open 'Search your Computer' -> type 'Terminal' -> Open the Terminal application
    * type: "sudo adduser [your-user-name] vboxsf" (note that copy/pasting does not work just yet).
    * Enter your Ubuntu user password and hit enter. This should look like this:
