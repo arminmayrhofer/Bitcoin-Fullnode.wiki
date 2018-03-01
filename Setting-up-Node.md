@@ -15,5 +15,8 @@ Assembled Odroid HC1:
 Make sure you secure the harddrive with the enclosed screw
 
 # Armbian installation on SD Card
+* Download the latest stable version of the 'Debian' OS for your Odroid from [here](https://dl.armbian.com/odroidxu4/). Select latest stable _next version. Filename should read like this: 'Debian_..._next.7z'
+* Unzip this file in your download folder
+* Download 'Etcher' from [here](https://etcher.io/). You will use this software to copy the Debian OS onto your SD card later
 
 
