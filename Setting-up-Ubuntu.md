@@ -33,7 +33,7 @@ You will use this downloaded Ubuntu OS through VirtualBox.
 # Preparation of Ubuntu
 ## Launch Ubuntu for the first time
 * Click on your newly created image
-  ![](https://github.com/alphamike01/Bitcoin-Fullnode/blob/master/Ubuntu_icon.png)
+![](https://github.com/alphamike01/Bitcoin-Fullnode/blob/master/Ubuntu_icon.png)
 * Select 'Settings'
 * Select 'Storage'
 * Add CD image by clicking the CD symbol
