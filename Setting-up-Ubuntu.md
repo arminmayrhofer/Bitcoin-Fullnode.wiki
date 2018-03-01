@@ -54,12 +54,7 @@ There are some additional applications that we want to install to support our wo
 * Chromium Web Browser
 ![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/VB_Ubuntu_Chromium_Browser.png)
 
-* Launch your newly installed Chromium Web Browser and install the following applications
-   * Etcher
-   * PyBitmessage
-
-***
-> To be continued
-
+* Launch your newly installed Chromium Web Browser and install the following applications:
+   * PyBitmessage - might use this for encrypted, peer-to-peer messaging later
 
 Compare the [VirtualBox User Manual](https://www.virtualbox.org/manual/) for details
