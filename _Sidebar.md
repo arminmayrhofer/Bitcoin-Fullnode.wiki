@@ -4,3 +4,6 @@
 * [Setting up Ubuntu](https://github.com/arminmayrhofer/Bitcoin-Fullnode/wiki/Setting-up-Ubuntu)
    * [Installation on Mac](https://github.com/arminmayrhofer/Bitcoin-Fullnode/wiki/Setting-up-Ubuntu#installation-on-mac)
    * [Preparation of Ubuntu](https://github.com/arminmayrhofer/Bitcoin-Fullnode/wiki/Setting-up-Ubuntu#preparation-of-ubuntu)
+* [Setting up Node](https://github.com/arminmayrhofer/Bitcoin-Fullnode/wiki/Setting-up-Node)
+   * [Hardware](https://github.com/arminmayrhofer/Bitcoin-Fullnode/wiki/Setting-up-Node#hardware)
+   * [Armbian Installation on SD Card](https://github.com/arminmayrhofer/Bitcoin-Fullnode/wiki/Setting-up-Node#hardware)
