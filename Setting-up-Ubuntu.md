@@ -57,4 +57,11 @@ There are some additional applications that we want to install to support our wo
 * Launch your newly installed Chromium Web Browser and install the following applications:
    * PyBitmessage - might use this for encrypted, peer-to-peer messaging later
 
+* Share Folders and Clipboard
+   * From Ubuntu, go to the main Menu -> Devices -> Insert Guest Addition CD image
+   * Select 'Run'
+   ![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/VirtualBox_Guest_Edition.png) 
+* Share you /Download Folder between your local and the virtual machine. This will be necessary to exchange files
+* Share your clipboard between your local and the virtual machine. This will be helpful to copy/paste terminal commands
+
 Compare the [VirtualBox User Manual](https://www.virtualbox.org/manual/) for details
