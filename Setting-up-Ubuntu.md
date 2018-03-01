@@ -59,8 +59,10 @@ There are some additional applications that we want to install to support our wo
 
 * Share Folders and Clipboard
    * From Ubuntu, go to the main Menu -> Devices -> Insert Guest Addition CD image
-   * Select 'Run'
-   ![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/VirtualBox_Guest_Edition.png) 
+   * Select 'Run' and enter your Ubuntu password. Press return to close the terminal window once installations is complete
+   * Folder: got to the main Menu -> Devices -> Shared Folders -> Shared Folder Settings
+      * Select the small 'Add Folder' icon
+   * On the top-right cogwheel select 'Shut down' then 'Restart' to restart Ubuntu after the installation
 * Share you /Download Folder between your local and the virtual machine. This will be necessary to exchange files
 * Share your clipboard between your local and the virtual machine. This will be helpful to copy/paste terminal commands
 
