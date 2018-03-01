@@ -1,5 +1,5 @@
 **Table of Content**
-1.  [Home](https://github.com/arminmayrhofer/Bitcoin-Fullnode/wiki)
+1. [Home](https://github.com/arminmayrhofer/Bitcoin-Fullnode/wiki)
 2. [Prerequisities](https://github.com/arminmayrhofer/Bitcoin-Fullnode/wiki/Prerequisites)
 3. [Setting up Ubuntu](https://github.com/arminmayrhofer/Bitcoin-Fullnode/wiki/Setting-up-Ubuntu)
    * [Installation on Mac](https://github.com/arminmayrhofer/Bitcoin-Fullnode/wiki/Setting-up-Ubuntu#installation-on-mac)
