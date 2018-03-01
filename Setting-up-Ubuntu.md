@@ -64,6 +64,11 @@ There are some additional applications that we want to install to support our wo
       * Select the small 'Add Folder' icon
       * Select 'Other' and choose your 'Downloads' folder and check 'Auto-Mount'. You can choose any folder you want, but I suggest using the downloads folder to have direct access to downloaded files
    * Clipboard: go to the main Menu -> Devices -> Shared clipboard -> Bidirectional
+   * Open 'Search your Computer' -> type 'Terminal' -> Open the Terminal application
+   * type: "sudo adduser [your-user-name] vboxsf", note that copy/pasting does not work just yet
+   ![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Ubuntu_Terminal_adduser.png)
    * On the top-right cogwheel select 'Shut down' then 'Restart' to restart Ubuntu after the installation
+   * Now when you open you 'Finder' you should see your shared folder
+   ![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Ubuntu_Finder_SharedFolder.png)
 
 Compare the [VirtualBox User Manual](https://www.virtualbox.org/manual/) for details
