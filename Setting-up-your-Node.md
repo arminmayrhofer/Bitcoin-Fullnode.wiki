@@ -27,11 +27,19 @@ Make sure you secure the harddrive with the enclosed screw
 ## Re-encrypt the Debian image file
 Follow these steps to re-encrypt the image file of the Debian download. Afterwards only you will be able to access the Debian/Armbian OS that will run your node
 * Open Terminal and enter these commands
-1. `sudo losetup /dev/loop0 ~/Downloads/Armbian_5.37_Odroidxu4_Debian_jessie_next_4.9.71/Armbian_5.37_Odroidxu4_Debian_jessie_next_4.9.71.img`
-   * I've used a download file as of March-2017. Make sure you use the latest file name and folder name to ensure this command works correctly. If there is no error message it means 'Success'.
+1. `sudo losetup /dev/loop0 ~/Downloads/Armbian_5.37_Odroidxu4_Debian_stretch_next_4.9.71.img`
    * The command [losetup](http://manpages.ubuntu.com/manpages/xenial/man8/losetup.8.html) is setting up your Debian image file as a [loop device](https://en.wikipedia.org/wiki/Loop_device), so that we can manipulate it further.
 2. `sudo partprobe /dev/loop0`
    * This tells Ubuntu to re-read this loop devices, check out details for [partprobe](http://manpages.ubuntu.com/manpages/trusty/man8/partprobe.8.html).
-3. 
+3. `sudo cryptsetup-reencrypt -h sha512 -s 512 /dev/loop0p2`
+   * You will be asked to enter the keyphrase. Enter 'abcd' as the default keyphrase that was used in the build generic build process of the Debian OS. This process might not return. Wait a few minutes in case it is stuck and close and restart the Terminal
+
+## Change the default phassphrase
+1. `sudo cryptsetup -y luksAddKey /dev/loop0p2`
+   * Now you select your individiual passphrase for your Debian OS.
+   * Enter password for your Ubuntu user
+   * 'Enter any existing passphrase:' Here enter the 'abcd' and re-enter to verify
+   * 'Enter new passphrase for key slot:' Select a new passphrase and enter this. You will use this passphrase to unlock your Debian OS
+
 
 
