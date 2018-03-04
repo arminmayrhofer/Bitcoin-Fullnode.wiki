@@ -49,4 +49,11 @@ Follow these steps to re-encrypt the image file of the Debian download. Afterwar
 After all these steps your terminal window should looks something like this:
 ![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Ubuntu_Terminal_passphrase_change.png)
 
-
+## Flash to SD-Card
+Now we will copy the updated Debian OS image to your SD card using Etcher. To avoid SD drive detection issues between your machine and the VirtualBox I suggest copying your updated Armbian image file to your local machine into the shared folder 'sf_Downloads'.
+1. Insert your SD Card into your machines SD card Slot. Us the SD Adaptaper or an external SD card reader as applies to your machine hardware
+2. Open Etcher
+3. Select your image file
+4. Select the SD Card slot
+5. Select 'Flash'
+![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Etcher_Flash.png)
