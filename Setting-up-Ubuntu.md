@@ -63,7 +63,7 @@ There are some additional applications that we want to install to support our wo
    ![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Ubuntu_Terminal_P7zip.png)
    
 
-* Share Folders and Clipboard - this will help exchange files and do copy/paste between your local machine and Ubuntu
+* Setting up Share Folders and Clipboard - this will help exchange files and do copy/paste between your local machine and Ubuntu
    * From Ubuntu, go to the main Menu -> Devices -> Insert Guest Addition CD image
    * Select 'Run' and enter your Ubuntu password. Press return to close the terminal window once installations is complete
    * **Folders**: go to the main Menu -> Devices -> Shared Folders -> Shared Folder Settings
