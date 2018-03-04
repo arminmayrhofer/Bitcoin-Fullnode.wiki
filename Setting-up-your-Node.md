@@ -34,7 +34,7 @@ Follow these steps to re-encrypt the image file of the Debian download. Afterwar
 3. `sudo cryptsetup-reencrypt -h sha512 -s 512 /dev/loop0p2`
    * You will be asked to enter the keyphrase. Enter 'abcd' as the default keyphrase that was used in the build generic build process of the Debian OS. This process might not return. Wait a few minutes in case it is stuck and close and restart the Terminal
 
-## Change the default phassphrase
+## Change the default passphrase
 1. `sudo cryptsetup -y luksAddKey /dev/loop0p2`
    * Now you select your individiual passphrase for your Debian OS.
    * Enter password for your Ubuntu user
