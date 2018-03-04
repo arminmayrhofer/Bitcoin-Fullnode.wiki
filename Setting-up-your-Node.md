@@ -29,6 +29,8 @@ Make sure you secure the harddrive with the enclosed screw
 ## Re-encrypt the Debian image file
 Follow these steps to re-encrypt the image file of the Debian download. Afterwards only you will be able to access the Debian/Armbian OS that will run your node
 * Open Terminal and enter these commands
-* `sudo losetup /dev/loop0 ~/Downloads/Armbian_5.37_Odroidxu4_Debian_jessie_next_4.9.71/Armbian_5.37_Odroidxu4_Debian_jessie_next_4.9.71.img`
-    * This is the download file as of March-2017. Make sure you use the latest file name and folder name to ensure this command works correctly. If there is no error message it means 'Success'.
+1. `sudo losetup /dev/loop0 ~/Downloads/Armbian_5.37_Odroidxu4_Debian_jessie_next_4.9.71/Armbian_5.37_Odroidxu4_Debian_jessie_next_4.9.71.img`
+    * I've used a download file as of March-2017. Make sure you use the latest file name and folder name to ensure this command works correctly. If there is no error message it means 'Success'.
+2. `sudo partprobe /dev/loop0`
+
 
