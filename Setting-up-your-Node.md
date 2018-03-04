@@ -47,6 +47,6 @@ Follow these steps to re-encrypt the image file of the Debian download. Afterwar
 3. `sudo losetup -d /dev/loop0`
    * This detaches the loop device
 After all these steps your terminal window should looks something like this:
-![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Ubuntu_Terminal_passphrase.png)
+![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Ubuntu_Terminal_passphrase_change.png)
 
 
