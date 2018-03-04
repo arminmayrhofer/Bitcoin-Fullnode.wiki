@@ -58,9 +58,11 @@ There are some additional applications that we want to install to support our wo
    * PyBitmessage - might use this for encrypted, peer-to-peer messaging later
 * Launch Termininal and install
    * P7Zip - the unzip software you need for some of your downloads
-   * `sudo apt-get install p7zip-full`
-   * You will be prompted for your Ubuntu password and it should look like this:
-   ![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Ubuntu_Terminal_P7zip.png)
+      * `sudo apt-get install p7zip-full`
+      * You will be prompted for your Ubuntu password and it should look like this:
+      ![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Ubuntu_Terminal_P7zip.png)
+   * Install cryptsetup - will use to encrypt both the OS and the Bitcoin node
+      * `sudo apt install cryptsetup-bin'
    
 
 * Setting up Share Folders and Clipboard - this will help exchange files and do copy/paste between your local machine and Ubuntu
