@@ -3,6 +3,13 @@ Your Node consists of 3 main parts:
 2. **OS**: We are using an Armbian OS that is well suited for Odroid devices with ARM processors. This will be installed on an SD card.
 3. **Harddrive**: The actual harddrive onto which we will install the Bitcoin full node
 
+# A word on security:
+The aim of this guide is to provide a fully encrypted version of a node that can neither be tampered with online, nor can be compromised in case somebody gains physical access to your node. There are 3 main components that need to be encrypted in order to ensure this:
+1. Armbian OS (SD Card)
+2. Bitcoin Node (Harddrive)
+3. Password Entry/Access (Trezor)
+To ensure a state-of the art encryption, this guide includes a full encryption of the Armbian OS, the Bitcoin Node and includes a password access controlled by the Trezor password manager.
+
 # Hardware
 
 Get familiar with your hardware first.
@@ -15,8 +22,12 @@ Assembled Odroid HC1:
 Make sure you secure the harddrive with the enclosed screw
 
 # Armbian installation on SD Card
-* Download the latest stable version of the 'Debian' OS for your Odroid from [here](https://dl.armbian.com/odroidxu4/). Select latest stable _next version. Filename should read like this: 'Debian_..._next.7z'
-* Unzip this file in your download folder
+* User your Ubuntu Chromium browser to download the latest stable version of the 'Debian' OS for your Odroid from [here](https://dl.armbian.com/odroidxu4/). Select latest stable _next version. Filename should read like this: 'Debian_..._next.7z'
+* Extract this file in your download folder
 * Download 'Etcher' from [here](https://etcher.io/). You will use this software to copy the Debian OS onto your SD card later
 
+## Re-encrypt the Debian image file
+Follow these steps to re-encrypt the image file of the Debian download. Afterwards only you will be able to access the Debian/Armbian OS that will run your node
+* Open Terminal and enter these commands
+*'sudo losetup /dev/loop0 ~/Downloads/Armbian_5.37_Odroidxu4_Debian_jessie_next_4.9.71/Armbian_5.37_Odroidxu4_Debian_jessie_next_4.9.71.img' This is the download file as of March-2017. Make sure you use the latest file name and folder name to ensure this command works correctly. If there is no error message it means 'Success'.
 
