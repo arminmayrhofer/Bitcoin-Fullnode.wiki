@@ -40,6 +40,13 @@ Follow these steps to re-encrypt the image file of the Debian download. Afterwar
    * Enter password for your Ubuntu user
    * 'Enter any existing passphrase:' Here enter the 'abcd' and re-enter to verify
    * 'Enter new passphrase for key slot:' Select a new passphrase and enter this. You will use this passphrase to unlock your Debian OS
-
+2. `sudo cryptsetup luksRemoveKey /dev/loop0p2`
+   * Now we delete the generic 'abcd' password to restrict access only to you
+   * Enter password for your Ubuntu user
+   * 'Enter passphrase to be deleted:' Enter 'abcd'
+3. `sudo losetup -d /dev/loop0`
+   * This detaches the loop device
+After all these steps your terminal window should looks something like this:
+![](Ubuntu_Terminal_passphrase.png)
 
 
