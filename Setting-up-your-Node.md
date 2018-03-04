@@ -57,5 +57,5 @@ Now we will copy the updated Debian OS image to your SD card using Etcher. To av
 4. Select the SD Card slot
 5. Select 'Flash'
 ![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Etcher_Flash.png)
-6. Upon completion select 'Eject'. Keep in mind that this is an encrypted image file, so your operation system will not be able to read it, that's exepcted
+6. Upon completion select 'Eject'. Keep in mind that this is an encrypted image file, so your operation system will not be able to read it, that's expected
 ![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Etcher_Eject.png)
