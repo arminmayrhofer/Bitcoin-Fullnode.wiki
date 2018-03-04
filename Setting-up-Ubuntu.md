@@ -56,6 +56,7 @@ There are some additional applications that we want to install to support our wo
 
 * Launch your newly installed Chromium Web Browser and install the following applications:
    * PyBitmessage - might use this for encrypted, peer-to-peer messaging later
+   * Download 'Etcher' from [here](https://etcher.io/). You will use this software to copy the Debian OS onto your SD card later
 * Launch Termininal and install
    * P7Zip - the unzip software you need for some of your downloads
       * `sudo apt-get install p7zip-full`
