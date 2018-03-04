@@ -8,7 +8,7 @@ The aim of this guide is to provide a fully encrypted version of a node that can
 1. Armbian OS (SD Card)
 2. Bitcoin Node (Harddrive)
 3. Password Entry/Access (Trezor)
-To ensure a state-of the art encryption, this guide includes a full encryption of the Armbian OS, the Bitcoin Node and includes a password access controlled by the Trezor password manager.
+To ensure a state-of the art encryption, this guide includes a full encryption of the Armbian OS, the Bitcoin Node and includes a password access controlled by the Trezor password manager. The Armbian OS has been rebuilt using the Debian Build process to allow full disc encryption using [LUKS](https://en.wikipedia.org/wiki/Linux_Unified_Key_Setup).
 
 # Hardware
 
@@ -22,9 +22,7 @@ Assembled Odroid HC1:
 Make sure you secure the harddrive with the enclosed screw
 
 # Armbian installation on SD Card
-* User your Ubuntu Chromium browser to download the latest stable version of the 'Debian' OS for your Odroid from [here](https://dl.armbian.com/odroidxu4/). Select latest stable _next version. Filename should read like this: 'Debian_..._next.7z'
-* Extract this file in your download folder
-* Download 'Etcher' from [here](https://etcher.io/). You will use this software to copy the Debian OS onto your SD card later
+* Download the rebuilt Armbian image file containing the LUKS encryption from our dropbox [here](https://www.dropbox.com/s/1y8q9itqvwq7eb9/Armbian_5.37_Odroidxu4_Debian_stretch_next_4.9.71.img?dl=0). (This is a temporary location and will be ported to a github repository in the future.)
 
 ## Re-encrypt the Debian image file
 Follow these steps to re-encrypt the image file of the Debian download. Afterwards only you will be able to access the Debian/Armbian OS that will run your node
