@@ -31,8 +31,9 @@ Follow these steps to re-encrypt the image file of the Debian download. Afterwar
 * Open Terminal and enter these commands
 1. `sudo losetup /dev/loop0 ~/Downloads/Armbian_5.37_Odroidxu4_Debian_jessie_next_4.9.71/Armbian_5.37_Odroidxu4_Debian_jessie_next_4.9.71.img`
    * I've used a download file as of March-2017. Make sure you use the latest file name and folder name to ensure this command works correctly. If there is no error message it means 'Success'.
-   * The command [losetup](http://manpages.ubuntu.com/manpages/xenial/man8/losetup.8.html) is setting up your Debian image file as a loop device, so that we can manipulate it further.
+   * The command [losetup](http://manpages.ubuntu.com/manpages/xenial/man8/losetup.8.html) is setting up your Debian image file as a [loop device](https://en.wikipedia.org/wiki/Loop_device), so that we can manipulate it further.
 2. `sudo partprobe /dev/loop0`
-   * asdf
+   * This tells Ubuntu to re-read this loop devices, check out details for [partprobe](http://manpages.ubuntu.com/manpages/trusty/man8/partprobe.8.html).
+3. 
 
 
