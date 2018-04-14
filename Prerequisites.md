@@ -15,7 +15,7 @@ You will learn how to install the relevant components required for setting up an
 * Debian as your Full Node OS
 
 ## Hardware
-The Bitcoin full node includes all transactions and block since the genesis block aka the beginning of the Bitcoin mainnet went online. While you can run a full node is a truncated node called 'prune mode' the full node is as of this writing about 160 GB large ([Blockchain Size Chart](https://blockchain.info/charts/blocks-size?timespan=all)) and increase roughly 150 MG per day.
+The Bitcoin full node includes all transactions and block since the genesis block aka the beginning of the Bitcoin mainnet went online. While you can run a full node is a truncated node called 'prune mode' the full node is as of this writing about 160 GB large ([Blockchain Size Chart](https://blockchain.info/charts/blocks-size?timespan=all)) and increase roughly 150 MB per day.
 To allow sufficient computing power and low cost we suggest this setup.
 * Odroid HC1
 * 500-1000 GB NAS-ready 2.5" harddrive
