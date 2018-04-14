@@ -24,10 +24,12 @@ You will use this downloaded Ubuntu OS through VirtualBox.
 * Click 'New'
 * Select the follow parameters:
    * Screen 1
-   (Memory Size: Choose around 9 GB to allow sufficient space for Ubuntu to run)
+   (Memory Size: Choose around 50% of your RAM to allow sufficient space for Ubuntu to run. In my example this is 8000 MB)
    ![](https://github.com/alphamike01/Bitcoin-Fullnode/blob/master/Ubuntu_VB.png)
-   * Screen 2
-   (Use the default parameters on the 'File Location' page)
+   * Screen 2 'Hard Disk': Choose default 'Create a virtual hard disk now'
+   * Screen 3 'Hard Disk file type': Choose default 'VDI (VirtualBox Disk Image)'
+   * Screen 4 'Storage on physical hard disk': Choose default 'Dynamically allocated'
+   * Screen 5 'File location and size': Change to 20,00 GB
    ![](https://github.com/alphamike01/Bitcoin-Fullnode/blob/master/Ubuntu_file_location.png)
 
 # Preparation of Ubuntu
