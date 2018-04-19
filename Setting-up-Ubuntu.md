@@ -86,7 +86,7 @@ This will help exchange files and do copy/paste between your local machine and U
 * Navigate to the `Download` folder and right-click `Extract Here`
 * You will use this software to copy the Debian OS onto your SD card later. You might only require Etcher on your local machine and not on your Virtualbox. More on that later.
 4. Tor Browser - IGNORE FOR NOW - DRAFT
-This browser will ensure you will surf the web privately
+* This browser will ensure you will surf the web privately
 * Go to the `Ubuntu Software` Icon and search for `Tor Browser`
 * Install the Tor Browser software
 * There is an issue with the existing verification key of Tor, open your Terminal and enter `gpg --homedir "$HOME/.local/share/torbrowser/gnupg_homedir/" --refresh-keys --keyserver pgp.mit.edu` which you should now be able to copy and past into the Terminal
@@ -97,6 +97,7 @@ Ubuntu runs a bit sluggish with the default settings. It is highly recommended t
 2. In VirtualBox choose `Settings` and `System`
    * On the `Motherboard` tab uncheck `Floppy`
    * Also set your set your `Base Memory`to about 50% of your RAM, in my case 8000 MB
+   ![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Settings%20System%20Motherboard.png)
 3. Choose `Processor` tab
    * Increase Processors to 2
    * Check `Enable PAE/NX``
