@@ -32,35 +32,31 @@ You will use this downloaded Ubuntu OS through VirtualBox.
    * Screen 5 'File location and size': Change to 20,00 GB
    ![](https://github.com/alphamike01/Bitcoin-Fullnode/blob/master/Ubuntu_file_location.png)
 
-# Preparation of Ubuntu
+# Set up Ubuntu
 ## Launch Ubuntu for the first time
-* Click on your newly created image
+1. Click on your newly created image
 ![](https://github.com/alphamike01/Bitcoin-Fullnode/blob/master/Ubuntu_icon.png)
-* Select 'Settings'
-* Select 'Storage'
-* Add CD image by clicking the CD symbol
+2. Select 'Settings'
+3. Select 'Storage'
+4. Add CD image by clicking the CD symbol
 ![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/CD_image.png)
-* Click 'Choose Disk' and select the Ubuntu .iso image file you downloaded earlier
-* Confirm with 'OK'
-* Run Ubuntu by double-clicking or clicking 'Start'
-* Choose your language
-* Select 'Install Ubuntu'
-* Check 'Download updates while installing Ubuntu'
-* Use the default option 'Erase disk and install Ubuntu'. Don't worry, the warning relates to what VirtualBox sees. VirtualBox has no knowledge of and access to your actual OS, it lives in a virtual machine only.
-* Select 'Continue' on the 'Write the changes to disk' screen.
-* Continue through the setup wizard for your location and keyboard layout
-* Enter your details in 'Who are you'. I suggest to keep it simply. This will be the login and password to use to access/unlock Ubuntu on your virtual machine, so remember or write this down.
-* Let the installation finish and restart Ubuntu with 'Restart Now'
+5. Click 'Choose Disk' and select the Ubuntu .iso image file you downloaded earlier
+6. Confirm with 'OK'
+7. Run Ubuntu by double-clicking or clicking 'Start'
+8. Choose your language
+9. Select 'Install Ubuntu'
+10. Check 'Download updates while installing Ubuntu'
+11. Use the default option 'Erase disk and install Ubuntu'. Don't worry, the warning relates to what VirtualBox sees. VirtualBox has no knowledge of and access to your actual OS, it lives in a virtual machine only.
+12. Select 'Continue' on the 'Write the changes to disk' screen.
+13. Continue through the setup wizard for your location and keyboard layout
+14. Enter your details in 'Who are you'. I suggest to keep it simply. This will be the login and password to use to access/unlock Ubuntu on your virtual machine, so remember or write this down.
+15. Let the installation finish and restart Ubuntu with 'Restart Now'
 
-## Tuning your virtual Ubuntu
-Ubuntu runs a bit sluggish with the default settings. It is highly recommended to also carry out these configuration tweak next to ensure you have a smooth Ubuntu experience.
-1. asdf
-2. 
-
-## Additional setup for Ubuntu
+## Additional pre-requisities in Ubuntu
 There are some additional applications that we want to install to support our work on the Bitcoin Node and overall make things easier to use. Select to the 'Application Software' icon in the navigation on the left and install:
-* Chromium Web Browser
-![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/VB_Ubuntu_Chromium_Browser.png)
+1. Tor Browser
+** Go to the `Ubuntu Software`Icon and search for `Tor Browser``
+** Install the Tor Browser software
 
 * Launch your newly installed Chromium Web Browser and install the following applications:
    * PyBitmessage - might use this for encrypted, peer-to-peer messaging later
@@ -89,6 +85,15 @@ There are some additional applications that we want to install to support our wo
    * Now when you open you 'Finder' you should see your shared folder called 'sf_Downloads'
    ![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Ubuntu_Finder_SharedFolder.png)
    * Copy/Paste will now also work between your machine and Ubuntu, however the keyboard shortcuts are likely different. Instead of 'cmd-c or p' on Mac, you will need to use 'shift-ctrl-c or p' in Ubuntu. Alternatively, just use right-click and 'paste'.
+
+## Performance Tuning your virtual Ubuntu instance and Miscellaneous
+Ubuntu runs a bit sluggish with the default settings. It is highly recommended to also carry out these configuration tweak next to ensure you have a smooth Ubuntu experience.
+1. asdf
+2. 
+* Tor as default
+* Make snapshot to revert (how to clone)
+
+
 
 Compare the [VirtualBox User Manual](https://www.virtualbox.org/manual/) for details
 
