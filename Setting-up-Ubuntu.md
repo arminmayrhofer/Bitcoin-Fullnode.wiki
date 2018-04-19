@@ -101,9 +101,11 @@ Ubuntu runs a bit sluggish with the default settings. It is highly recommended t
 3. Choose `Processor` tab
    * Increase Processors to 2
    * Check `Enable PAE/NX``
+   ![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Settings%20System%20Processor.png)
 4. Choose `Display` and `Screen` tab
    * Increase Video Memory to 64 MB
    * Check `Enable 3D Acceleration`
+   ![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Settings%20Display%20Screen.png)
 5. Click `OK` to finish
 
 ## Create a Backup
@@ -111,8 +113,9 @@ In order to keep all those settings for the future and in case you need to exper
 1. Ensure you Ubuntu is shut down
 2. Click on your instance in VB and select `Take`. Select an appropriate name and description for your snapshot
 3. At any point in time you can right-click this snapshot and select `Restore` to bring back your original setting.
+![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Snapshot%20Restore.png)
 
-Compare the [VirtualBox User Manual](https://www.virtualbox.org/manual/) for details
+Compare the [VirtualBox User Manual](https://www.virtualbox.org/manual/) for more details
 
 ***
 NEXT CHAPTER: [Setting up your Node](https://github.com/arminmayrhofer/Bitcoin-Fullnode/wiki/Setting-up-your-Node)
