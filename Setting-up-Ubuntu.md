@@ -30,7 +30,7 @@ You will use this downloaded Ubuntu OS through VirtualBox.
    * Screen 3 'Hard Disk file type': Choose default 'VDI (VirtualBox Disk Image)'
    * Screen 4 'Storage on physical hard disk': Choose default 'Dynamically allocated'
    * Screen 5 'File location and size': Change to 20,00 GB
-   ![](https://github.com/alphamike01/Bitcoin-Fullnode/blob/master/Ubuntu_file_location.png)
+   ![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Harddrive%2020%20GB.png)
 
 # Set up Ubuntu
 ## Launch Ubuntu for the first time
