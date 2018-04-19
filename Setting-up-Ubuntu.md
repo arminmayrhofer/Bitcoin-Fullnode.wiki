@@ -47,9 +47,15 @@ You will use this downloaded Ubuntu OS through VirtualBox.
 * Select 'Install Ubuntu'
 * Check 'Download updates while installing Ubuntu'
 * Use the default option 'Erase disk and install Ubuntu'. Don't worry, the warning relates to what VirtualBox sees. VirtualBox has no knowledge of and access to your actual OS, it lives in a virtual machine only.
+* Select 'Continue' on the 'Write the changes to disk' screen.
 * Continue through the setup wizard for your location and keyboard layout
-* Enter your details in 'Who are you'. I suggest to keep it simply. This will be the login and password to use to access/unlock Ubuntu on your virtual machine
+* Enter your details in 'Who are you'. I suggest to keep it simply. This will be the login and password to use to access/unlock Ubuntu on your virtual machine, so remember or write this down.
 * Let the installation finish and restart Ubuntu with 'Restart Now'
+
+## Tuning your virtual Ubuntu
+Ubuntu runs a bit sluggish with the default settings. It is highly recommended to also carry out these configuration tweak next to ensure you have a smooth Ubuntu experience.
+1. asdf
+2. 
 
 ## Additional setup for Ubuntu
 There are some additional applications that we want to install to support our work on the Bitcoin Node and overall make things easier to use. Select to the 'Application Software' icon in the navigation on the left and install:
