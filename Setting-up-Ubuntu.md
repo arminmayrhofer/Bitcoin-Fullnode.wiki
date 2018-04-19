@@ -54,35 +54,41 @@ You will use this downloaded Ubuntu OS through VirtualBox.
 
 ## Additional pre-requisities in Ubuntu
 There are some additional applications that we want to install to support our work on the Bitcoin Node and overall make things easier to use. Select to the 'Application Software' icon in the navigation on the left and install:
-1. Tor Browser
-* Go to the `Ubuntu Software`Icon and search for `Tor Browser`
-* Install the Tor Browser software
-2. Launch your newly installed Tow Browser and install the following applications:
-   * Download 'Etcher' from [here](https://etcher.io/). You will use this software to copy the Debian OS onto your SD card later. You might only require Etcher on your local machine and not on your Virtualbox. More on that later.
-* Launch Termininal and install
-   * P7Zip - the unzip software you need for some of your downloads
-      * `sudo apt-get install p7zip-full`
-      * You will be prompted for your Ubuntu password and it should look like this:
-      ![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Ubuntu_Terminal_P7zip.png)
-   * Install cryptsetup - will use to encrypt both the OS and the Bitcoin node
-      * `sudo apt install cryptsetup-bin'
-   
-
-* Setting up Share Folders and Clipboard - this will help exchange files and do copy/paste between your local machine and Ubuntu
-   * From Ubuntu, go to the main Menu -> Devices -> Insert Guest Addition CD image
-   * Select 'Run' and enter your Ubuntu password. Press return to close the terminal window once installations is complete
-   * **Folders**: go to the main Menu -> Devices -> Shared Folders -> Shared Folder Settings
-      * Select the small 'Add Folder' icon
-      * Select 'Other' and choose your 'Downloads' folder and check 'Auto-Mount'. You can choose any folder you want, but I suggest using the downloads folder to have direct access to downloaded files
-   * **Clipboard**: go to the main Menu -> Devices -> Shared clipboard -> Bidirectional
+1. Setting up Share Folders and Clipboard
+This will help exchange files and do copy/paste between your local machine and Ubuntu
+* From Ubuntu, go to the main Menu -> Devices -> Insert Guest Addition CD image
+* Select `Run` and enter your Ubuntu password and click `Authenticate`.
+* Wait the script to run and at the end press return to close the terminal window
+   1. **Folders**
+   * Go to the main Menu -> Devices -> Shared Folders -> Shared Folder Settings
+   * Select the small `Add Folder` icon
+   * Select 'Other' and choose your `Downloads` folder and check `Auto-Mount`and '. You can choose any folder you want, but I suggest using the downloads folder to have direct access to downloaded files later.
+   * Verify your Folder is added and select `OK`
+   2. **Clipboard**
+   * Go to the main Menu -> Devices -> Shared clipboard -> Bidirectional
    * Open 'Search your Computer' -> type 'Terminal' -> Open the Terminal application
-   * type: "sudo adduser [your-user-name] vboxsf" (note that copy/pasting does not work just yet).
+   * type: "sudo adduser [your-Ubuntu-user-name] vboxsf" (note that copy/pasting does not work just yet).
    * Enter your Ubuntu user password and hit enter. This should look like this:
    ![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Ubuntu_Terminal_adduser.png)
-   * On the top-right cogwheel select 'Shut down' then 'Restart' to restart Ubuntu after the installation
+   * Close the Terminal window
+   * In order for the shared folders and clipboard to take effect, you need to restart. On the top-right cogwheel select 'Shut down' then 'Restart' to restart Ubuntu after the installation
    * Now when you open you 'Finder' you should see your shared folder called 'sf_Downloads'
    ![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Ubuntu_Finder_SharedFolder.png)
    * Copy/Paste will now also work between your machine and Ubuntu, however the keyboard shortcuts are likely different. Instead of 'cmd-c or p' on Mac, you will need to use 'shift-ctrl-c or p' in Ubuntu. Alternatively, just use right-click and 'paste'.
+1. Tor Browser
+This browser will ensure you will surf the web privately
+* Go to the `Ubuntu Software`Icon and search for `Tor Browser`
+* Install the Tor Browser software
+* There is an issue with the existing verification key of Tor, open your Terminal and enter `gpg --homedir "$HOME/.local/share/torbrowser/gnupg_homedir/" --refresh-keys --keyserver pgp.mit.edu`
+2. Etcher
+* Launch your newly installed Tow Browser and install the following applications:
+* Download 'Etcher' from [here](https://etcher.io/). You will use this software to copy the Debian OS onto your SD card later. You might only require Etcher on your local machine and not on your Virtualbox. More on that later.
+3. P7Zip
+* Launch Termininal and installP7Zip - the unzip software you need for some of your downloads
+* Enter `sudo apt-get install p7zip-full`
+* You will be prompted for your Ubuntu password and it should look like this:
+![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Ubuntu_Terminal_P7zip.png)
+
 
 ## Performance Tuning your virtual Ubuntu instance and Miscellaneous
 Ubuntu runs a bit sluggish with the default settings. It is highly recommended to also carry out these configuration tweak next to ensure you have a smooth Ubuntu experience.
