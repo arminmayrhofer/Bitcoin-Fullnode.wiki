@@ -75,28 +75,35 @@ This will help exchange files and do copy/paste between your local machine and U
    * Now when you open you 'Finder' you should see your shared folder called 'sf_Downloads'
    ![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Ubuntu_Finder_SharedFolder.png)
    * Copy/Paste will now also work between your machine and Ubuntu, however the keyboard shortcuts are likely different. Instead of 'cmd-c or p' on Mac, you will need to use 'shift-ctrl-c or p' in Ubuntu. Alternatively, just use right-click and 'paste'.
-1. Tor Browser
-This browser will ensure you will surf the web privately
-* Go to the `Ubuntu Software`Icon and search for `Tor Browser`
-* Install the Tor Browser software
-* There is an issue with the existing verification key of Tor, open your Terminal and enter `gpg --homedir "$HOME/.local/share/torbrowser/gnupg_homedir/" --refresh-keys --keyserver pgp.mit.edu`
-2. Etcher
-* Launch your newly installed Tow Browser and install the following applications:
-* Download 'Etcher' from [here](https://etcher.io/). You will use this software to copy the Debian OS onto your SD card later. You might only require Etcher on your local machine and not on your Virtualbox. More on that later.
-3. P7Zip
+2. P7Zip
 * Launch Termininal and installP7Zip - the unzip software you need for some of your downloads
 * Enter `sudo apt-get install p7zip-full`
 * You will be prompted for your Ubuntu password and it should look like this:
 ![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Ubuntu_Terminal_P7zip.png)
-
+3. Etcher
+* Launch your browser
+* Download `Etcher` from [here](https://etcher.io/)
+* Navigate to the `Download` folder and right-click `Extract Here`
+* You will use this software to copy the Debian OS onto your SD card later. You might only require Etcher on your local machine and not on your Virtualbox. More on that later.
+4. Tor Browser - IGNORE FOR NOW - DRAFT
+This browser will ensure you will surf the web privately
+* Go to the `Ubuntu Software` Icon and search for `Tor Browser`
+* Install the Tor Browser software
+* There is an issue with the existing verification key of Tor, open your Terminal and enter `gpg --homedir "$HOME/.local/share/torbrowser/gnupg_homedir/" --refresh-keys --keyserver pgp.mit.edu` which you should now be able to copy and past into the Terminal
 
 ## Performance Tuning your virtual Ubuntu instance and Miscellaneous
-Ubuntu runs a bit sluggish with the default settings. It is highly recommended to also carry out these configuration tweak next to ensure you have a smooth Ubuntu experience.
-1. asdf
-2. 
-* Tor as default
-* Make snapshot to revert (how to clone)
-
+Ubuntu runs a bit sluggish with the default settings. It is highly recommended to also carry out these configuration tweaks next to ensure you have a smooth Ubuntu experience.
+1. Shut down your Ubuntu
+2. In VirtualBox choose `Settings` and `System`
+   * On the `Motherboard` tab uncheck `Floppy`
+   * Also set your set your `Base Memory`to about 50% of your RAM, in my case 8000 MB
+3. Choose `Processor` tab
+   * Increase Processors to 2
+   * Check `Enable PAE/NX``
+4. Choose `Display` and `Screen` tab
+   * Increase Video Memory to 64 MB
+   * Check `Enable 3D Acceleration`
+5. Click `OK` to finish
 
 
 Compare the [VirtualBox User Manual](https://www.virtualbox.org/manual/) for details
