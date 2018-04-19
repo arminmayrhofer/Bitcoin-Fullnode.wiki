@@ -57,8 +57,7 @@ There are some additional applications that we want to install to support our wo
 1. Tor Browser
 * Go to the `Ubuntu Software`Icon and search for `Tor Browser`
 * Install the Tor Browser software
-* Launch your newly installed Chromium Web Browser and install the following applications:
-   * PyBitmessage - might use this for encrypted, peer-to-peer messaging later
+2. Launch your newly installed Tow Browser and install the following applications:
    * Download 'Etcher' from [here](https://etcher.io/). You will use this software to copy the Debian OS onto your SD card later. You might only require Etcher on your local machine and not on your Virtualbox. More on that later.
 * Launch Termininal and install
    * P7Zip - the unzip software you need for some of your downloads
