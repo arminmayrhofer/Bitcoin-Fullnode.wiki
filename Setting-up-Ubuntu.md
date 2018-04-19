@@ -105,6 +105,11 @@ Ubuntu runs a bit sluggish with the default settings. It is highly recommended t
    * Check `Enable 3D Acceleration`
 5. Click `OK` to finish
 
+## Create a Backup
+In order to keep all those settings for the future and in case you need to experiment with installs or at any point in team want to revert back to this clean configuration you can create backup which is called a snapshot:
+1. Ensure you Ubuntu is shut down
+2. Click on your instance in VB and select `Take`. Select an appropriate name and description for your snapshot
+3. At any point in time you can right-click this snapshot and select `Restore` to bring back your original setting.
 
 Compare the [VirtualBox User Manual](https://www.virtualbox.org/manual/) for details
 
