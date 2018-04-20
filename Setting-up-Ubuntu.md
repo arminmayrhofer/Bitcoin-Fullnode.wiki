@@ -66,8 +66,8 @@ This will help exchange files and do copy/paste between your local machine and U
    * Verify your Folder is added and select `OK`
    2. **Clipboard**
    * Go to the main Menu -> Devices -> Shared clipboard -> Bidirectional
-   * Open 'Search your Computer' -> type 'Terminal' -> Open the Terminal application
-   * type: "sudo adduser [your-Ubuntu-user-name] vboxsf" (note that copy/pasting does not work just yet).
+   * Open `Search your Computer` -> type `Terminal` -> Open the Terminal application
+   * type: `sudo adduser [your-Ubuntu-user-name] vboxsf` (note that copy/pasting does not work just yet).
    * Enter your Ubuntu user password and hit enter. This should look like this:
    ![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Ubuntu_Terminal_adduser.png)
    * Close the Terminal window
