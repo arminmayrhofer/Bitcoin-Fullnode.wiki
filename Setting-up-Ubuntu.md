@@ -85,11 +85,6 @@ This will help exchange files and do copy/paste between your local machine and U
 * Download `Etcher` from [here](https://etcher.io/)
 * Navigate to the `Download` folder and right-click `Extract Here`
 * You will use this software to copy the Debian OS onto your SD card later. You might only require Etcher on your local machine and not on your Virtualbox. More on that later.
-4. Tor Browser - IGNORE FOR NOW - DRAFT
-* This browser will ensure you will surf the web privately
-* Go to the `Ubuntu Software` Icon and search for `Tor Browser`
-* Install the Tor Browser software
-* There is an issue with the existing verification key of Tor, open your Terminal and enter `gpg --homedir "$HOME/.local/share/torbrowser/gnupg_homedir/" --refresh-keys --keyserver pgp.mit.edu` which you should now be able to copy and past into the Terminal
 
 ## Performance Tuning your virtual Ubuntu instance and Miscellaneous
 Ubuntu runs a bit sluggish with the default settings. It is highly recommended to also carry out these configuration tweaks next to ensure you have a smooth Ubuntu experience.
