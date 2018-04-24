@@ -102,14 +102,15 @@ Ubuntu runs a bit sluggish with the default settings. It is highly recommended t
    * Check `Enable 3D Acceleration`
    ![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Settings%20Display%20Screen.png)
 5. Choose `Network` and `Adapter 1` tab
-   * For `Attached to`choose `Bridged Adapter`
+   * For `Attached to`choose `NAT`
    * For `Name` choose your Wifi adapter
-   ![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Settings%20Network%20Adapter%201%20Bridged.png)
-6. Choose `Network` and `Adapter 2` tab
+   ![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Settings%20Network%20Adapter%201%20NAT.png)
+6. IGNORE FOR NOW (START) - Choose `Network` and `Adapter 2` tab
    * Check `Enable Network Adapter`
    * For `Attached to`choose `Host-only Adapter`
    * For `Name` choose `vboxnet0`
    ![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Settings%20Network%20Adapter%202%20Host-only.png)
+   *** . -- IGNORE FOR NOW (STOP)
 5. Click `OK` to finish
 
 ## Create a Backup
