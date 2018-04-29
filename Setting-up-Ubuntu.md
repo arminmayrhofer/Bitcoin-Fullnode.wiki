@@ -56,7 +56,8 @@ You will use this downloaded Ubuntu OS through VirtualBox.
 There are some additional applications that we want to install to support our work on the Bitcoin Node and overall make things easier to use. Select to the 'Application Software' icon in the navigation on the left and install:
 1. Setting up Share Folders and Clipboard
 This will help exchange files and do copy/paste between your local machine and Ubuntu
-* From Ubuntu, go to the main Menu -> Devices -> Insert Guest Addition CD image
+* While Ubunutu is running, look for the VirtualBox application menu, go to the main Menu -> Devices -> Insert Guest Addition CD image
+![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/VirtualBox_Devices.png)
 * Select `Run` and enter your Ubuntu password and click `Authenticate`.
 * Wait the script to run and at the end press return to close the terminal window
    1. **Folders**
