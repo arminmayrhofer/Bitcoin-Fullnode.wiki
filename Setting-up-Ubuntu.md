@@ -124,4 +124,4 @@ In order to keep all those settings for the future and in case you need to exper
 Compare the [VirtualBox User Manual](https://www.virtualbox.org/manual/) for more details
 
 ***
-NEXT CHAPTER: [Setting up your Node](https://github.com/arminmayrhofer/Bitcoin-Fullnode/wiki/Setting-up-your-Node)
+NEXT CHAPTER: [Setting up your Node](https://github.com/arminmayrhofer/Bitcoin-Fullnode/wiki/Setting-up-your-Node-OS)
