@@ -54,7 +54,7 @@ You will use this downloaded Ubuntu OS through VirtualBox.
 
 ## Additional pre-requisities in Ubuntu
 There are some additional applications that we want to install to support our work on the Bitcoin Node and overall make things easier to use. Select to the 'Application Software' icon in the navigation on the left and install:
-1. Installing Build Essentials
+1. Installing Build Essentials  
 The build-essential software contains an informational list of software’s which are treated as important for building Debian packages including gcc compiler, make and other needed tools.
 `sudo apt install build-essential`
 2. Setting up Share Folders and Clipboard
