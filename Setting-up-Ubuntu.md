@@ -103,8 +103,6 @@ Ubuntu runs a bit sluggish with the default settings. It is highly recommended t
    ![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Settings%20System%20Processor.png)
 4. Choose `Display` and `Screen` tab
    * Increase Video Memory to 64 MB
-   * Check `Enable 3D Acceleration`
-   ![](https://github.com/arminmayrhofer/Bitcoin-Fullnode/blob/master/Settings%20Display%20Screen.png)
 5. Choose `Network` and `Adapter 1` tab
    * For `Attached to`choose `NAT`
    * For `Name` choose your Wifi adapter
